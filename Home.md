@@ -9,7 +9,7 @@ back end/ frame works used
 
 Include data model
 (define + upload schema-db)
-https://app.dbdesigner.net/designer/schema/358613
+https://dbdesigner.page.link/8hQzA9FEiYrNfSyU9
 
 Add/define user end points
 
