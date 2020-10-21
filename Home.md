@@ -3,3 +3,5 @@
 # Index
 
 [Data Model](API-Info)
+
+[How To Set Up](How-To-Set-Up)
