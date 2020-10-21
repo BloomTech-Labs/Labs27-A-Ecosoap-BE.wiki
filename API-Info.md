@@ -1,7 +1,9 @@
 
 THIS IS A WORK IN PROGRESS
 
-# Welcome to the Labs27-A-Ecosoap-BE wiki
+[Home](Home)
+
+## Welcome to the Labs27-A-Ecosoap-BE wiki
 
 
 Explain data flow/over-all API use case
